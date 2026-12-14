@@ -2,6 +2,10 @@
   "name": "sedekah-cli",
   "version": "0.1.0",
   "description": "CLI tool for browsing Malaysian mosque and surau QR codes via sedekah.je",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faizkhairi/sedekah-cli.git"
+  },
   "type": "module",
   "bin": {
     "sedekah": "./dist/index.js"
