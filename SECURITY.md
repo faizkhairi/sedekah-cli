@@ -10,4 +10,4 @@ I maintain this project on my own, so I can't promise a fixed response time. I a
 
 ## Supported versions
 
-Only the latest release gets security fixes.
+There is no release yet, so security fixes go to the `main` branch.
